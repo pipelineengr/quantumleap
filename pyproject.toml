@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools >= 64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quantumleap"
+version = "0.1.0"
+requires-python = "~=3.12"
+description = "Python framework for testing quantum processor experiments with a simulated instrument."
+
+dependencies = [
+    "qiskit>=1.0",
+    "qiskit-aer>=0.14",
+    "scipy>=1.10",
+    "xarray>=2023.0",
+    "netCDF4>=1.6",
+    "pyyaml>=6.0",
+    "h5py>=3.15",
+    "numpy",
+    "xarray",
+    "fastapi",
+    "uvicorn",
+    "pydantic",
+    "pydantic-settings",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "black",
+    "ipython"
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["quantumleap*"]
+
+[project.scripts]
+quantumleap = "quantumleap.cli:main"

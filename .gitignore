@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+.coverage
+htmlcov/
+*.h5
+*.jsonl
+.vscode/
+.python-version

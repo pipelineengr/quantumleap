@@ -1,0 +1,7 @@
+qiskit>=1.0
+qiskit-aer>=0.14
+scipy>=1.10      # For curve-fit
+xarray>=2023.0   
+netCDF4>=1.6     
+pyyaml>=6.0      # For reading the project config
+h5py>=3.15
